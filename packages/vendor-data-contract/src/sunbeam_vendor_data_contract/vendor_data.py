@@ -69,6 +69,20 @@ class VendorDataCredential:
     credential_id: str
     credential_secret: str
 
+    def as_dict(self) -> dict[str, str]:
+        """Return the credential as a Juju secret content mapping."""
+        return {
+            CREDENTIAL_ID_KEY: self.credential_id,
+            CREDENTIAL_SECRET_KEY: self.credential_secret,
+        }
+
+    def __repr__(self) -> str:
+        """Return a redacted representation."""
+        return (
+            f"VendorDataCredential(credential_id={self.credential_id!r}, "
+            "credential_secret=<redacted>)"
+        )
+
 
 def _ensure_utf8(value: str, name: str) -> str:
     """Reject strings that cannot be encoded as UTF-8."""
