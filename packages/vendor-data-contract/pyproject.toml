@@ -1,0 +1,28 @@
+# SPDX-FileCopyrightText: 2026 - Canonical Ltd
+# SPDX-License-Identifier: Apache-2.0
+
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sunbeam-vendor-data-contract"
+version = "2027.1.0.dev0"
+description = "Vendor data contract for Nova in Sunbeam"
+readme = "README.md"
+requires-python = ">=3.12"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+
+[project.optional-dependencies]
+charm = ["ops"]
+
+[dependency-groups]
+dev = ["mypy", "ops", "pytest", "ruff"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+namespaces = false
+
+[tool.setuptools.package-data]
+sunbeam_vendor_data_contract = ["py.typed"]
