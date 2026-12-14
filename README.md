@@ -7,6 +7,7 @@ lockfile, and each package can be installed independently.
 | Package | Import | Tested Python versions |
 | --- | --- | --- |
 | [sunbeam-ndr-contract](packages/ndr-contract/) | `sunbeam_ndr_contract` | 3.12 and 3.14 |
+| [sunbeam-vendor-data-contract](packages/vendor-data-contract/) | `sunbeam_vendor_data_contract` | 3.12 and 3.14 |
 
 ## Development
 
